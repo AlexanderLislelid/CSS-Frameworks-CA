@@ -10,7 +10,7 @@
 /* Reusable components */
 
 .btn-primary {
-  @apply rounded-lg bg-indigo-500 px-5 py-2 font-medium text-white shadow-md transition hover:scale-105 hover:bg-indigo-600;
+  @apply cursor-pointer rounded-lg bg-indigo-500 px-5 py-2 font-medium text-white shadow-md transition hover:scale-105 hover:bg-indigo-600;
 }
 
 .follow-btn {
