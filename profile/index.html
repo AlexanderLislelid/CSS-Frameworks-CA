@@ -78,8 +78,12 @@
       <a
         href="../index.html"
         class="mx-6 flex size-8 items-center justify-center rounded-full bg-gray-300 text-black transition hover:bg-indigo-500 hover:text-white"
+        aria-label="Logout"
       >
-        <i class="fa-solid fa-arrow-right-from-bracket text-sm"></i>
+        <i
+          class="fa-solid fa-arrow-right-from-bracket text-sm"
+          aria-hidden="true"
+        ></i>
       </a>
     </nav>
     <nav
@@ -89,28 +93,31 @@
         href="../feed/index.html"
         class="flex flex-col items-center gap-1 text-gray-300 transition hover:text-indigo-400"
       >
-        <i class="fa-solid fa-house text-lg"></i>
+        <i class="fa-solid fa-house text-lg" aria-hidden="true"></i>
         <span class="text-xs">Feed</span>
       </a>
       <a
         href="../profile/index.html"
         class="flex flex-col items-center gap-1 text-indigo-400"
       >
-        <i class="fa-solid fa-user text-lg"></i>
+        <i class="fa-solid fa-user text-lg" aria-hidden="true"></i>
         <span class="text-xs">Profile</span>
       </a>
       <button
         class="flex cursor-pointer flex-col items-center gap-1 text-gray-300 transition hover:text-indigo-400"
         id="open-create-post"
       >
-        <i class="fa-solid fa-plus text-lg"></i>
+        <i class="fa-solid fa-plus text-lg" aria-hidden="true"></i>
         <span class="text-xs">Post</span>
       </button>
       <a
         href="../index.html"
         class="flex flex-col items-center gap-1 text-gray-300 transition hover:text-indigo-400"
       >
-        <i class="fa-solid fa-arrow-right-from-bracket text-lg"></i>
+        <i
+          class="fa-solid fa-arrow-right-from-bracket text-lg"
+          aria-hidden="true"
+        ></i>
         <span class="text-xs">Logout</span>
       </a>
       <div
@@ -149,8 +156,9 @@
           <h2 class="font-heading text-2xl">Bjørn Kafferud</h2>
           <button
             class="cursor-pointer rounded-lg bg-indigo-500 px-2 py-1 font-medium text-white shadow-md transition hover:scale-105 hover:bg-indigo-600"
+            aria-label="Follow"
           >
-            <i class="fa-solid fa-user-plus"></i>
+            <i class="fa-solid fa-user-plus" aria-hidden="true"></i>
           </button>
         </div>
         <div class="flex gap-4 text-sm">
@@ -163,10 +171,12 @@
         </p>
         <div class="mt-4 flex gap-4 text-sm">
           <span class="rounded-full bg-gray-800 px-2 py-1 text-gray-200"
-            ><i class="fa-solid fa-location-dot"></i> Bergen, Norway</span
+            ><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Bergen,
+            Norway</span
           >
           <span class="rounded-full bg-gray-800 px-2 py-1 text-gray-200"
-            ><i class="fa-solid fa-link"></i> Bkafferud.no</span
+            ><i class="fa-solid fa-link" aria-hidden="true"></i>
+            Bkafferud.no</span
           >
         </div>
         <div class="mt-10 grid grid-cols-3 gap-0.5 text-center">
@@ -198,8 +208,22 @@
           <div class="mt-4 flex justify-between">
             <p class="text-sm text-gray-400">2 Hours ago</p>
             <div class="flex items-center gap-4 text-sm">
-              <p><i class="fa-regular fa-comment"></i> 9</p>
-              <p><i class="fa-regular fa-heart"></i> 582</p>
+              <p>
+                <i
+                  class="fa-regular fa-comment"
+                  role="img"
+                  aria-label="comments"
+                ></i>
+                9
+              </p>
+              <p>
+                <i
+                  class="fa-regular fa-heart"
+                  role="img"
+                  aria-label="likes"
+                ></i>
+                582
+              </p>
             </div>
           </div>
         </div>
@@ -215,8 +239,22 @@
           <div class="mt-4 flex justify-between">
             <p class="text-sm text-gray-400">1 Day ago</p>
             <div class="flex items-center gap-4 text-sm">
-              <p><i class="fa-regular fa-comment"></i> 14</p>
-              <p><i class="fa-regular fa-heart"></i> 341</p>
+              <p>
+                <i
+                  class="fa-regular fa-comment"
+                  role="img"
+                  aria-label="comments"
+                ></i>
+                14
+              </p>
+              <p>
+                <i
+                  class="fa-regular fa-heart"
+                  role="img"
+                  aria-label="likes"
+                ></i>
+                341
+              </p>
             </div>
           </div>
         </div>
@@ -232,8 +270,22 @@
           <div class="mt-4 flex justify-between">
             <p class="text-sm text-gray-400">3 Days ago</p>
             <div class="flex items-center gap-4 text-sm">
-              <p><i class="fa-regular fa-comment"></i> 27</p>
-              <p><i class="fa-regular fa-heart"></i> 814</p>
+              <p>
+                <i
+                  class="fa-regular fa-comment"
+                  role="img"
+                  aria-label="comments"
+                ></i>
+                27
+              </p>
+              <p>
+                <i
+                  class="fa-regular fa-heart"
+                  role="img"
+                  aria-label="likes"
+                ></i>
+                814
+              </p>
             </div>
           </div>
         </div>
@@ -249,16 +301,30 @@
           <div class="mt-4 flex justify-between">
             <p class="text-sm text-gray-400">5 Days ago</p>
             <div class="flex items-center gap-4 text-sm">
-              <p><i class="fa-regular fa-comment"></i> 33</p>
-              <p><i class="fa-regular fa-heart"></i> 1.2k</p>
+              <p>
+                <i
+                  class="fa-regular fa-comment"
+                  role="img"
+                  aria-label="comments"
+                ></i>
+                33
+              </p>
+              <p>
+                <i
+                  class="fa-regular fa-heart"
+                  role="img"
+                  aria-label="likes"
+                ></i>
+                1.2k
+              </p>
             </div>
           </div>
         </div>
         <div class="my-12 flex items-center gap-4 text-xs text-gray-400">
           <div class="h-px flex-1 bg-white/10"></div>
           <button class="text-indigo-400" popovertarget="popover-not-available">
-            <i class="fa-solid fa-angles-down"></i> LOAD MORE
-            <i class="fa-solid fa-angles-down"></i>
+            <i class="fa-solid fa-angles-down" aria-hidden="true"></i> LOAD MORE
+            <i class="fa-solid fa-angles-down" aria-hidden="true"></i>
           </button>
           <div class="h-px flex-1 bg-white/10"></div>
         </div>
@@ -303,16 +369,21 @@
           <div class="flex gap-4 text-gray-400">
             <a
               href="https://www.instagram.com/"
+              aria-label="Instagram"
               class="transition hover:text-indigo-400"
-              ><i class="fa-brands fa-instagram"></i
+              ><i class="fa-brands fa-instagram" aria-hidden="true"></i
             ></a>
-            <a href="https://x.com/" class="transition hover:text-indigo-400"
-              ><i class="fa-brands fa-x-twitter"></i
+            <a
+              href="https://x.com/"
+              aria-label="X"
+              class="transition hover:text-indigo-400"
+              ><i class="fa-brands fa-x-twitter" aria-hidden="true"></i
             ></a>
             <a
               href="https://www.tiktok.com/"
+              aria-label="TikTok"
               class="transition hover:text-indigo-400"
-              ><i class="fa-brands fa-tiktok"></i
+              ><i class="fa-brands fa-tiktok" aria-hidden="true"></i
             ></a>
           </div>
 
